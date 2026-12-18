@@ -1,0 +1,454 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #f3f6fc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 1050px;
+    min-height: 570px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(25, 55, 100, 0.10);
+}
+
+.login-image {
+    background:
+        linear-gradient(rgba(10, 40, 90, 0.25), rgba(10, 40, 90, 0.55)),
+        url('../img/sekolah.jpg') center/cover no-repeat;
+    display: flex;
+    align-items: flex-end;
+    padding: 40px;
+}
+
+.school-overlay {
+    color: white;
+}
+
+.school-overlay h1 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.school-overlay p {
+    font-size: 14px;
+}
+
+.login-form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 45px;
+}
+
+.login-content {
+    width: 100%;
+    max-width: 350px;
+}
+
+.logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.logo {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.logo h1 {
+    color: #1554a5;
+    font-size: 34px;
+    letter-spacing: 1px;
+}
+
+.logo p {
+    color: #263b59;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+.logo span {
+    color: #77849a;
+    font-size: 13px;
+}
+
+.login-content h2 {
+    color: #172b4d;
+    font-size: 23px;
+    margin-bottom: 7px;
+}
+
+.subtitle {
+    color: #7b8798;
+    font-size: 14px;
+    margin-bottom: 27px;
+}
+
+.form-group {
+    margin-bottom: 19px;
+}
+
+.form-group label {
+    display: block;
+    color: #344563;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #d7dfeb;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+}
+
+.form-group input:focus {
+    border-color: #2166c2;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    background: #1554a5;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #104583;
+}
+
+.error-message {
+    background: #fff0f0;
+    color: #c0392b;
+    padding: 11px;
+    border-radius: 6px;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.login-footer {
+    text-align: center;
+    color: #929dad;
+    font-size: 12px;
+    margin-top: 35px;
+}
+
+@media (max-width: 700px) {
+    .login-container {
+        grid-template-columns: 1fr;
+    }
+
+    .login-image {
+        min-height: 180px;
+        padding: 25px;
+    }
+
+    .login-form {
+        padding: 35px 25px;
+    }
+}
+
+/* ABSENKU login: selaras dengan landing page. */
+* {
+    font-family: inherit;
+}
+
+body {
+    position: relative;
+    isolation: isolate;
+    overflow-x: hidden;
+    padding: 36px;
+    color: #172b4d;
+    font-family: Inter, "Segoe UI Variable", Aptos, "Segoe UI", sans-serif;
+    background:
+        radial-gradient(ellipse at 8% 14%, rgba(91, 160, 255, .18), transparent 32rem),
+        radial-gradient(ellipse at 92% 82%, rgba(88, 211, 196, .16), transparent 30rem),
+        linear-gradient(140deg, #f8fbff 0%, #edf5ff 55%, #f7fbff 100%);
+}
+
+.login-container {
+    position: relative;
+    z-index: 1;
+    width: min(100%, 1080px);
+    min-height: 600px;
+    border: 1px solid rgba(255, 255, 255, .94);
+    border-radius: 28px;
+    background: rgba(255, 255, 255, .84);
+    box-shadow: 0 28px 80px rgba(26, 67, 119, .16), 0 4px 14px rgba(26, 67, 119, .06);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+.login-image {
+    position: relative;
+    isolation: isolate;
+    min-height: 600px;
+    padding: 48px;
+    overflow: hidden;
+    background: url('../img/sekolah.jpg') center / cover no-repeat;
+}
+
+.login-image::before,
+.login-image::after {
+    content: "";
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    pointer-events: none;
+}
+
+.login-image::before {
+    background:
+        linear-gradient(180deg, rgba(9, 38, 82, .08) 8%, rgba(9, 38, 82, .8) 100%),
+        linear-gradient(120deg, rgba(17, 73, 143, .28), rgba(29, 145, 180, .16));
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+}
+
+.login-image::after {
+    inset: auto -60px -100px auto;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: rgba(59, 177, 206, .35);
+    filter: blur(75px);
+}
+
+.school-overlay {
+    position: relative;
+    z-index: 1;
+    max-width: 390px;
+    padding: 23px 25px;
+    border: 1px solid rgba(255, 255, 255, .25);
+    border-radius: 19px;
+    background: rgba(11, 42, 83, .34);
+    box-shadow: 0 12px 35px rgba(8, 30, 61, .16);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.school-overlay h1 {
+    margin-bottom: 8px;
+    font-size: clamp(22px, 2.4vw, 30px);
+    letter-spacing: -.4px;
+}
+
+.school-overlay p {
+    color: rgba(255, 255, 255, .88);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.login-form {
+    padding: 46px clamp(30px, 5vw, 68px);
+}
+
+.login-content {
+    max-width: 370px;
+}
+
+.logo {
+    margin-bottom: 32px;
+}
+
+.logo img {
+    width: 58px;
+    height: 58px;
+    padding: 5px;
+    margin-bottom: 9px;
+    border: 1px solid rgba(190, 215, 245, .7);
+    border-radius: 17px;
+    background: linear-gradient(145deg, #fff, #f0f6ff);
+    box-shadow: 0 8px 20px rgba(21, 84, 165, .1);
+}
+
+.logo h1 {
+    color: #1764c0;
+    font-size: 31px;
+    font-weight: 800;
+    letter-spacing: .7px;
+}
+
+.logo p {
+    margin-top: 2px;
+    color: #263b59;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.logo span {
+    color: #788ba3;
+    font-size: 12px;
+}
+
+.login-content h2 {
+    margin-bottom: 5px;
+    font-size: 25px;
+    letter-spacing: -.5px;
+}
+
+.subtitle {
+    margin-bottom: 25px;
+    color: #718096;
+    font-size: 14px;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    margin-bottom: 7px;
+    color: #344563;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.form-group input {
+    padding: 13px 15px;
+    border: 1px solid #d7e3f1;
+    border-radius: 12px;
+    background: rgba(248, 251, 255, .82);
+    color: #172b4d;
+    font-size: 14px;
+    transition: border-color 180ms ease, box-shadow 180ms ease, background 180ms ease;
+}
+
+.form-group input::placeholder {
+    color: #9aa9bb;
+}
+
+.form-group input:focus {
+    border-color: #3285d6;
+    outline: none;
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(50, 133, 214, .13);
+}
+
+.login-content form button {
+    margin-top: 4px;
+    padding: 14px 18px;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #1554a5, #3285d6);
+    box-shadow: 0 10px 22px rgba(21, 84, 165, .21);
+    font-size: 14px;
+    transition: transform 180ms ease, box-shadow 180ms ease, filter 180ms ease;
+}
+
+.login-content form button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.05);
+    box-shadow: 0 14px 28px rgba(21, 84, 165, .26);
+}
+
+.error-message {
+    border: 1px solid #ffd1d1;
+    border-radius: 11px;
+    background: #fff4f4;
+    line-height: 1.5;
+}
+
+.login-footer {
+    margin-top: 23px;
+    color: #98a6b7;
+    font-size: 11px;
+}
+
+.login-home-link {
+    display: inline-flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 12px;
+    color: #286ab2;
+    font-size: 12px;
+    font-weight: 650;
+    text-decoration: none;
+}
+
+.login-home-link:hover {
+    color: #104583;
+    text-decoration: underline;
+}
+
+@media (max-width: 900px) and (min-width: 701px) {
+    .login-container {
+        min-height: 540px;
+    }
+
+    .login-image {
+        min-height: 540px;
+        padding: 30px;
+    }
+
+    .login-form {
+        padding: 36px 28px;
+    }
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 18px;
+    }
+
+    .login-container {
+        max-width: 480px;
+        min-height: 0;
+        border-radius: 23px;
+    }
+
+    .login-image {
+        min-height: 190px;
+        padding: 18px;
+        align-items: flex-end;
+    }
+
+    .school-overlay {
+        padding: 15px 17px;
+        border-radius: 15px;
+    }
+
+    .school-overlay h1 {
+        font-size: 20px;
+    }
+
+    .login-form {
+        padding: 30px 25px 26px;
+    }
+
+    .logo {
+        margin-bottom: 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+}
